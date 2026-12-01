@@ -1,0 +1,52 @@
+# 🚀 UNIQUE LAUNCHER
+
+A lightweight, fast, and modern **Minecraft Java Edition** launcher with a sleek dark UI, built-in **Modrinth** integration, multi-instance isolation, and automatic GitHub updates.
+
+![License](https://img.shields.io/github/license/plutoplatehouse-oss/unique-launcher)
+![Latest Release](https://img.shields.io/github/v/release/plutoplatehouse-oss/unique-launcher)
+![Platform](https://img.shields.io/badge/platform-Windows-blue)
+
+---
+
+## ✨ Key Features
+
+* **Account Management:** Supports both **Offline** profiles and **Microsoft** accounts.
+* **Mod Loader Support:** Launch Vanilla Minecraft, **Fabric**, and **Forge** seamlessly.
+* **Built-in Modrinth Hub:**
+  * Search, filter by category (*Library*, *Magic*, *Technology*, *Adventure*, etc.), and sort by *Relevance*, *Downloads*, or *Followers*.
+  * One-click installation with automatic dependency resolution for **Mods**, **Modpacks**, **Resource Packs**, and **Shaders**.
+* **Instance Isolation:** Keep separate Minecraft versions, mod setups, configs, and worlds completely isolated.
+* **System & Diagnostics:**
+  * **Java Manager:** Automatically detect or manually assign Java JDK/JRE paths per instance.
+  * **Live Console:** Real-time game output and crash logs for fast troubleshooting.
+  * **Settings:** Customize RAM allocation, window resolution, and launcher preferences.
+* **Automatic Updates:** Built-in GitHub Releases updater notifies you when a new version is available and installs updates seamlessly.
+
+---
+
+## 📥 Installation (Windows)
+
+1. Visit the [Releases](https://github.com/plutoplatehouse-oss/unique-launcher/releases) page.
+2. Download the latest Windows build (`.exe`, `.msi`, or `.zip`) under **Assets**.
+3. Run the installer (or extract the `.zip` and open `UniqueLauncher.exe`).
+4. Open **Java Manager** to verify your Java installation, select or create an instance, and click **Play**.
+
+---
+
+## 🔄 Publishing Updates (Maintainer Guide)
+
+Unique Launcher checks `https://api.github.com/repos/plutoplatehouse-oss/unique-launcher/releases/latest` on startup:
+
+1. Update the version constant in your source code (e.g., `1.0.0` → `1.0.1`) and compile the Windows build.
+2. Go to **Releases → Draft a new release** on GitHub.
+3. Set the tag using semantic versioning (e.g., `v1.0.1`).
+4. Write your release notes in the description *(include `[FORCE]` in the title or body to make an update mandatory)*.
+5. Upload the compiled Windows build to **Assets** and click **Publish release**.
+
+---
+
+## 🛠️ Building from Source
+
+```bash
+git clone [https://github.com/plutoplatehouse-oss/unique-launcher.git](https://github.com/plutoplatehouse-oss/unique-launcher.git)
+cd unique-launcher
